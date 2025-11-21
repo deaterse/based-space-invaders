@@ -22,3 +22,4 @@ A modern take on the classic Space Invaders with Web3 integration:
 - [x] Base network support
 🛠️ [x] High score NFT minting 🛠️ (not yet)
 - [x] On-chain transaction history
+<img width="2163" height="1208" alt="image" src="https://github.com/user-attachments/assets/b4eef166-ce5a-4502-8fb6-809d5501be33" />
